@@ -38,7 +38,7 @@ I am actively building real-world projects to strengthen my analytical skills an
 
 ## 🌐 Connect with me:
 
-* 🔗 LinkedIn: https://linkedin.com/in/your-profile
+* 🔗 LinkedIn: www.linkedin.com/in/rushi-nandan-reddy-gopu-29466524a
 * 📧 Email: [yourmail@gmail.com](mailto:yourmail@gmail.com)
 
 ---
