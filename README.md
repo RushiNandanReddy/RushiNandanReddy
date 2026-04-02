@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Hello, welcome to my GitHub!
 
-<!--
-**RushiNandanReddy/RushiNandanReddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **aspiring Data Analyst** with a strong foundation in data analysis, visualization, and problem-solving. I enjoy working with data to uncover meaningful insights and support better business decisions.
 
-Here are some ideas to get you started:
+I have hands-on experience with tools like **Python, SQL, Excel, and Power BI**, where I have worked on projects involving data cleaning, exploratory data analysis (EDA), and dashboard creation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am actively building real-world projects to strengthen my analytical skills and looking for opportunities to contribute to data-driven teams.
+
+---
+
+## 🚀 What you’ll find here:
+
+🛠️ Data Analytics Projects using real-world datasets
+📊 Interactive dashboards and reports
+📚 Practical implementations of SQL and Python
+📈 End-to-end data analysis workflows
+
+---
+
+## 💡 Key Strengths:
+
+* Data Cleaning & Transformation
+* Exploratory Data Analysis (EDA)
+* Data Visualization & Dashboarding
+* Strong problem-solving and analytical thinking
+
+---
+
+## 🧰 Tech Stack:
+
+* 🐍 Python (Pandas, NumPy, Matplotlib)
+* 🗄️ SQL (MySQL, SQL Server)
+* 📊 Power BI
+* 📈 Excel
+* 🌐 HTML (Basic)
+
+---
+
+## 🌐 Connect with me:
+
+* 🔗 LinkedIn: https://linkedin.com/in/your-profile
+* 📧 Email: [yourmail@gmail.com](mailto:yourmail@gmail.com)
+
+---
+
+## 🎯 Career Objective:
+
+To start my career as a Data Analyst where I can apply my skills in data analysis, contribute to business growth, and continuously learn and improve in a professional environment.
+
+---
+
+✨ *“Transforming raw data into actionable insights.”*
+
